@@ -1,0 +1,16 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Generated Files
+generated_app.py
+prefab_server.log
+*.txt
